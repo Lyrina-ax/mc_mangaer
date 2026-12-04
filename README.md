@@ -5,7 +5,7 @@ Minecraft 1.21.1 / NeoForge 21.1.268 server modpack, managed with [packwiz](http
 ## Install / update (server)
 
 ```bash
-java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/<owner>/<repo>/main/pack.toml
+java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/Lyrina-ax/mc_mangaer/main/pack.toml
 ```
 
 The installer is idempotent: it downloads missing/changed mods and removes mods no longer in the pack.
