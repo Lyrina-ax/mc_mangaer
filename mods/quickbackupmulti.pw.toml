@@ -1,0 +1,13 @@
+name = "QuickBackupMulti"
+filename = "QuickBakcupMulti-Reforged-mc1.21-neoforge-3.2.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DgWBIBY5/versions/pFqT9D5R/QuickBakcupMulti-Reforged-mc1.21-neoforge-3.2.6.jar"
+hash-format = "sha512"
+hash = "94c1dbfa89b10f60e8a93f8659a8495b6ce6b60c8dc9ac337196a4e176fc29abfd403eec98b1778766d95e03e184a6b07954c2b3882a75cf62b4052baaf92b81"
+
+[update]
+[update.modrinth]
+mod-id = "DgWBIBY5"
+version = "pFqT9D5R"
