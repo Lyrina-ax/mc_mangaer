@@ -1,6 +1,6 @@
 name = "MC NeoForge Server"
 author = "server"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]

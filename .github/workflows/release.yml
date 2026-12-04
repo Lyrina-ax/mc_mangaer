@@ -17,21 +17,37 @@ jobs:
         with:
           go-version: '1.24'
 
-      - name: Build packwiz and export mrpack
+      - name: Export client-only mrpack
         run: |
           export PATH="$HOME/go/bin:$PATH"
           go install github.com/packwiz/packwiz@latest
           packwiz modrinth export
-          mkdir -p dist
           VERSION="${GITHUB_REF_NAME#v}"
-          mv *.mrpack "dist/mc-neoforge-1.21.1-${VERSION}.mrpack"
-          cd dist
-          sha256sum "mc-neoforge-1.21.1-${VERSION}.mrpack" > "mc-neoforge-1.21.1-${VERSION}.mrpack.sha256"
+          SRC=$(ls *.mrpack | head -1)
+          mkdir -p dist
+          DST="dist/mc-neoforge-client-1.21.1-${VERSION}.mrpack"
+          python3 - "$SRC" "$DST" <<'PY'
+          import json, sys, zipfile
+          src, dst = sys.argv[1], sys.argv[2]
+          with zipfile.ZipFile(src) as zin:
+              index = json.loads(zin.read('modrinth.index.json'))
+              before = len(index['files'])
+              index['files'] = [f for f in index['files'] if f.get('env', {}).get('client') != 'unsupported']
+              print(f"client files: {len(index['files'])}/{before}")
+              with zipfile.ZipFile(dst, 'w', zipfile.ZIP_DEFLATED) as zout:
+                  for item in zin.infolist():
+                      if item.filename == 'modrinth.index.json':
+                          zout.writestr(item, json.dumps(index, indent=2))
+                      else:
+                          zout.writestr(item, zin.read(item.filename))
+          PY
+          sha256sum "$DST" > "${DST}.sha256"
+          ls -lh dist
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          name: MC NeoForge ${{ github.ref_name }}
+          name: MC NeoForge ${{ github.ref_name }} (client)
           generate_release_notes: true
           files: |
             dist/*.mrpack
