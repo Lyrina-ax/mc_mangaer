@@ -1,0 +1,6 @@
+# Files that are repo tooling/docs, not part of the server/client instance
+.github/
+dist/
+*.mrpack
+*.mrpack.sha256
+README.md

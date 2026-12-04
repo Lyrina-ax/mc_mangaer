@@ -1,6 +1,6 @@
 name = "QuickBackupMulti"
 filename = "QuickBakcupMulti-Reforged-mc1.21-neoforge-3.2.6.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/DgWBIBY5/versions/pFqT9D5R/QuickBakcupMulti-Reforged-mc1.21-neoforge-3.2.6.jar"

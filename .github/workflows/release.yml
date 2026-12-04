@@ -26,7 +26,7 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           mv *.mrpack "dist/mc-neoforge-1.21.1-${VERSION}.mrpack"
           cd dist
-          sha256sum *.mrpack > *.mrpack.sha256
+          sha256sum "mc-neoforge-1.21.1-${VERSION}.mrpack" > "mc-neoforge-1.21.1-${VERSION}.mrpack.sha256"
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
