@@ -23,7 +23,8 @@ jobs:
           go install github.com/packwiz/packwiz@latest
           packwiz modrinth export
           VERSION="${GITHUB_REF_NAME#v}"
-          SRC=$(ls *.mrpack | head -1)
+          SRC="MC NeoForge Server-${VERSION}.mrpack"
+          test -f "$SRC"
           mkdir -p dist
           DST="dist/mc-neoforge-client-1.21.1-${VERSION}.mrpack"
           python3 - "$SRC" "$DST" <<'PY'
