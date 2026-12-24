@@ -1,12 +1,12 @@
 name = "MC NeoForge Server"
 author = "server"
-version = "1.0.5"
+version = "1.0.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "06aeffb75ecfee6dc5effeb3f00e2d027c7d3c2e731f63a9eb2d600368002e9e"
+hash = "df1c4b4602f4aff093acf71eaceca0d0b12db0695bec844aaede0c59ba0205e3"
 
 [versions]
 minecraft = "1.21.1"

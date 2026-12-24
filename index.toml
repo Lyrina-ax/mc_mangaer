@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/directauth.pw.toml"
-hash = "a3805d73cc9813cfb347ddae8d1d5656bbcc3b1a168c30c01d8ecc7db2fd2c75"
+hash = "7742e11cb645009623ed92caa4fe7fa98254a7e29acf611002a758b9d979465e"
 metafile = true
 
 [[files]]
