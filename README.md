@@ -4,8 +4,8 @@ Minecraft 1.21.1 / NeoForge 21.1.268, managed with [packwiz](https://packwiz.inf
 
 One metadata source, two install sets selected by `side` in each `mods/*.pw.toml`:
 
-- **server**: 15 mods (12 `both` + QBM / Lithium / Krypton)
-- **client**: 27 mods (12 `both` + 15 `client`-only, incl. Sodium, Iris, AppleSkin, JEI, Jade, JourneyMap, JER, IPN, Neat, Prickle, Mouse Tweaks)
+- **server**: 22 mods (19 `both` + QBM / Lithium / Krypton)
+- **client**: 34 mods (19 `both` + 15 `client`-only, incl. Sodium, Iris, AppleSkin, JEI, Jade, JourneyMap, JER, IPN, Neat, Prickle, Mouse Tweaks)
 
 ## Server install / update
 
@@ -30,6 +30,6 @@ packwiz refresh                      # regenerate index.toml
 
 ## Notes
 
-- Mods: 30 total; 15 client-only, 3 server-only, 12 both.
+- Mods: 39 total; 15 client-only, 5 server-only, 19 both.
 - FTB Library / FTB Ultimine / Twilight Forest come from CurseForge CDN URLs (no CF API key on the server), so `packwiz update` will not bump them automatically.
 - `.packwizignore` keeps README / `.github` / `dist` / `.mrpack` out of server/client instances.
